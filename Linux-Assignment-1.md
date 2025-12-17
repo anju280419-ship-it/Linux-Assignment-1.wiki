@@ -21,7 +21,7 @@ To display the current system date and time the command is date
 5. Create a directory named training in your home directory.
 
 To create a directory name training in home directory is mkdir training
-<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/4d65939e-8659-4904-817d-5be3f409d2cb" />
+<img width="1274" height="647" alt="image" src="https://github.com/user-attachments/assets/08abf9de-6027-465f-89b7-7024a24eb866" />
 
 6. Create the directory path /oracle/app/data in one single command.
 
