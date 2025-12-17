@@ -16,7 +16,7 @@ To display the calendar of the year 2026 the command is cal 2026
 4. Run a command to display the current system date and time.
 
 To display the current system date and time the command is date
-<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/c8c8bd06-211b-4d5d-9781-62ff52de021b" />
+<img width="450" height="150" alt="image" src="https://github.com/user-attachments/assets/c8c8bd06-211b-4d5d-9781-62ff52de021b" />
 
 5. Create a directory named training in your home directory.
 
@@ -42,12 +42,12 @@ To create an empty file named test.txt in the current directory inside training 
 9. Change directory to your home directory.
 
 To change directory to your home directory is cd
-<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/1d908aa3-7fbc-4510-94b4-99fe6e2c1531" />
+<img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/1d908aa3-7fbc-4510-94b4-99fe6e2c1531" />
 
 10. Move to the previous working directory.
 
 The previous working directory is cd ..
-<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/40fe5d3b-7a76-4a60-b139-8ba2633dedec" />
+<img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/40fe5d3b-7a76-4a60-b139-8ba2633dedec" />
 
 11. Display the present working directory.
 The present working directory is pwd
