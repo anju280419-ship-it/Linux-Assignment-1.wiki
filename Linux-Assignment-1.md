@@ -26,6 +26,8 @@ To create a directory name training in home directory is mkdir training
 6. Create the directory path /oracle/app/data in one single command.
 
 To create the directory path /oracle/app/data in one single command is mkdir -p oracle/app/data
+<img width="1312" height="349" alt="image" src="https://github.com/user-attachments/assets/e1ae3737-9fcb-4829-96e0-0c1196ac76fa" />
+
 
 7. Change your current location to training directory
 
@@ -44,10 +46,12 @@ To change directory to your home directory is cd
 
 10. Move to the previous working directory.
 
-The previous working directory is 
+The previous working directory is cd ..
+<img width="749" height="295" alt="image" src="https://github.com/user-attachments/assets/40fe5d3b-7a76-4a60-b139-8ba2633dedec" />
 
 11. Display the present working directory.
 The present working directory is pwd
+<img width="649" height="122" alt="image" src="https://github.com/user-attachments/assets/c27758c2-d84b-43a9-b4eb-a7800d664995" />
 
 
 
