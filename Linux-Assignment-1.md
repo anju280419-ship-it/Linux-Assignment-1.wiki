@@ -47,7 +47,7 @@ To change directory to your home directory is cd
 10. Move to the previous working directory.
 
 The previous working directory is cd ..
-<img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/40fe5d3b-7a76-4a60-b139-8ba2633dedec" />
+<img width="700" height="150" alt="image" src="https://github.com/user-attachments/assets/40fe5d3b-7a76-4a60-b139-8ba2633dedec" />
 
 11. Display the present working directory.
 The present working directory is pwd
