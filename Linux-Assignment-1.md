@@ -16,7 +16,7 @@ To display the calendar of the year 2026 the command is cal 2026
 4. Run a command to display the current system date and time.
 
 To display the current system date and time the command is date
-<img width="350" height="100" alt="image" src="https://github.com/user-attachments/assets/c8c8bd06-211b-4d5d-9781-62ff52de021b" />
+<img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/c8c8bd06-211b-4d5d-9781-62ff52de021b" />
 
 5. Create a directory named training in your home directory.
 
