@@ -72,4 +72,7 @@ command.
 
 19. Count how many times the word “failed” appears in auth.log.
 
+<img width="1453" height="583" alt="image" src="https://github.com/user-attachments/assets/d062ff5d-d8e5-45fc-bc04-85dcccf8328a" />
+
+
 
