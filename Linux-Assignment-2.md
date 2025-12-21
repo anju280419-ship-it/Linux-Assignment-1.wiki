@@ -72,7 +72,19 @@ command.
 
 19. Count how many times the word “failed” appears in auth.log.
 
+20. Copy a file named part1.txt from home location to /backup /.
+
+21. Copy an entire directory /scripts (including its contents) to /backup/scripts/.
+
+22. Rename the file part1.txt to data_old.txt.
+
+23. Move all .txt files from home directory tohome directory/backup.
+
+24. Display the full calendar for the year 2026.
+
 <img width="1453" height="583" alt="image" src="https://github.com/user-attachments/assets/d062ff5d-d8e5-45fc-bc04-85dcccf8328a" />
+
+25. Show the calendar for the current month along with the previous and next month.
 
 <img width="1644" height="1449" alt="image" src="https://github.com/user-attachments/assets/f66fb48c-bddb-4b92-beee-a4e833250c62" />
 
