@@ -76,9 +76,13 @@ command.
 
 21. Copy an entire directory /scripts (including its contents) to /backup/scripts/.
 
+
 22. Rename the file part1.txt to data_old.txt.
 
-23. Move all .txt files from home directory tohome directory/backup.
+<img width="1219" height="830" alt="image" src="https://github.com/user-attachments/assets/d0961b03-5bbe-40a3-a144-61f7c6a4793d" />
+
+23. Move all .txt files from home directory to home directory/backup.
+
 
 24. Display the full calendar for the year 2026.
 
