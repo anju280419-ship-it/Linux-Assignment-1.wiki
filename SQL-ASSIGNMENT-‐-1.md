@@ -1,7 +1,7 @@
 **1. Select all columns from the EMPLOYEES table.**
 ANSWER : COMMAND IS - DESC EMPLOYEES
 
-<img width="1000 height="400" alt="image" src="https://github.com/user-attachments/assets/44c4d4e3-c888-4816-bcf9-d53026e2b719" />
+<img width="1558" height="651" alt="image" src="https://github.com/user-attachments/assets/bccbcf50-a130-4384-ae86-fdc9af54c029" />
 
 <img width="1384" height="1260" alt="image" src="https://github.com/user-attachments/assets/a5c8db69-299d-40a9-9345-9b7f3da472a1" />
 
