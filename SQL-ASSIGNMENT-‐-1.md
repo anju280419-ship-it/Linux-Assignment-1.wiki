@@ -7,6 +7,8 @@ ANSWER : COMMAND IS - DESC EMPLOYEES
 
 
 **2. Retrieve the first and last names of all employees.**
+<img width="1392" height="1721" alt="image" src="https://github.com/user-attachments/assets/9f93f228-bc7e-43c1-a863-fbcbf71504da" />
+
 
 **3. Show all employees whose salary greater then 4000 or less then 14000.**
 
