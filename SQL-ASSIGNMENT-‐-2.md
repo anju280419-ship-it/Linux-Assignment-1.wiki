@@ -75,6 +75,15 @@
 
 20. Find employees earning maximum salary in the company.
 
+21. Display employees who earn more than their department’s average salary.
+
+**22. Find employees working in the same department as Steven King.**
+
+**23. Display employees who have the same job as employee 102.**
+
+**24. Find employees whose salary is greater than all employees in department 50.**
+
+**25. Display employees who earn the second highest salary.**
 
 
 
