@@ -44,6 +44,53 @@
 
 12. Display department-wise average salary.
 
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/8933d200-d15f-4c26-ab81-765c61bbe5cb" />
+
+13. Show maximum salary in each department.
+
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/934e74ba-5c82-42b4-be3d-5fecad48f6f1" />
+
+14. Find departments having more than 5 employees.
+
+<img width="1000" height="150" alt="image" src="https://github.com/user-attachments/assets/38e148e0-7170-4bb3-a392-d0448930a24f" />
+
+15. Display department-wise total salary expense.
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/daf2ac81-7b5d-4288-8563-8628ea1f9c56" />
+
+16. Find job-wise average salary.
+
+<img width="999" height="400" alt="image" src="https://github.com/user-attachments/assets/df845d7f-835c-46bb-b0cc-5f5c849f60ff" />
+
+17. Show departments where average salary > 8000.
+
+<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/80489913-58ee-46ef-b00a-7c6b2fbc85db" />
+
+18. Display minimum and maximum salary for each job_id.
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/a26a1fe2-9bd5-4025-9674-b72d8d78aa99" />
+
+19. Display employees who earn more than the average salary.
+
+
+20. Find employees earning maximum salary in the company.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
