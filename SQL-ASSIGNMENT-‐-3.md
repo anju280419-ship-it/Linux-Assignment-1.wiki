@@ -16,13 +16,13 @@
 
 **5. Display employee name, manager name, and department name.**
 
-<img width="2228" height="918" alt="image" src="https://github.com/user-attachments/assets/484809aa-3c3d-42aa-9f4e-f17b373e51ae" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/484809aa-3c3d-42aa-9f4e-f17b373e51ae" />
 
 **6. List all employees who work in the same department as their manager.**
 
 **7. Show employees whose salary is greater than their manager’s salary.**
 
-<img width="2226" height="389" alt="image" src="https://github.com/user-attachments/assets/c12539f9-e74e-4767-9549-a97125bd851b" />
+<img width="500" height="150" alt="image" src="https://github.com/user-attachments/assets/c12539f9-e74e-4767-9549-a97125bd851b" />
 
 **8. Display department name and the number of employees in each department.**
 
